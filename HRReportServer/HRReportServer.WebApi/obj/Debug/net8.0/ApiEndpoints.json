@@ -1,0 +1,1174 @@
+[
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.DailyWorkTime.AbnormalPunchTimeController",
+    "Method": "GetAbnormalFiveteenMinuteCollectByParam",
+    "RelativePath": "api/abnormalpunchtime/getabnormalfiveteen-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "punchReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.TimeLabor.DailyWorkTime.Request.DailyPunchTypeRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.TLData.AbsenteeismReportController",
+    "Method": "AbsenteeismReportExportExcel",
+    "RelativePath": "api/absenteeismreport/absenteeismreport-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.TLData.AbsenteeismReportController",
+    "Method": "GetAbsenteeismReportByParam",
+    "RelativePath": "api/absenteeismreport/getabsenteeismreport-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "absentRepDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.TimeLabor.TLData.AbsenteeismReport.Request.AbsenteeismRepRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.TLData.AbsenteeismReportController",
+    "Method": "GetAbsenteeismReportEmpByParam",
+    "RelativePath": "api/absenteeismreport/getabsenteeismreport01-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "absentRepEmpDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.TimeLabor.TLData.AbsenteeismReport.Request.AbsenteeismRepEmpRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.TLData.AbsenteeismSummaryController",
+    "Method": "AbsenteeismSummaryAcmExportExcel",
+    "RelativePath": "api/absenteeismsummary/absenteeismsummaryacm-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.TLData.AbsenteeismSummaryController",
+    "Method": "AbsenteeismSummaryConExportExcel",
+    "RelativePath": "api/absenteeismsummary/absenteeismsummarycon-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.TLData.AbsenteeismSummaryController",
+    "Method": "GetAbsenteeismSummaryAcmByParam",
+    "RelativePath": "api/absenteeismsummary/getabsenteeismsummaryacm-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "absentSumDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.TimeLabor.TLData.AbsenteeismSummary.Request.AbsenteeismSumRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.TLData.AbsenteeismSummaryController",
+    "Method": "GetAbsenteeismSummaryAcmDtByParam",
+    "RelativePath": "api/absenteeismsummary/getabsenteeismsummaryacm01-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "absentSumDtDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.TimeLabor.TLData.AbsenteeismSummary.Request.AbsenteeismSumDtRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.TLData.AbsenteeismSummaryController",
+    "Method": "GetAbsenteeismSummaryConByParam",
+    "RelativePath": "api/absenteeismsummary/getabsenteeismsummarycon-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "absentSumDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.TimeLabor.TLData.AbsenteeismSummary.Request.AbsenteeismSumRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.TLData.AbsenteeismSummaryController",
+    "Method": "GetAbsenteeismSummaryConDtByParam",
+    "RelativePath": "api/absenteeismsummary/getabsenteeismsummarycon01-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "absentSumDtDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.TimeLabor.TLData.AbsenteeismSummary.Request.AbsenteeismSumDtRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.DailyWorkTime.AbsentNoReasonController",
+    "Method": "GetAbsentNoReasonCollectByParam",
+    "RelativePath": "api/absentnoreason/getabsentnoreason-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "periodReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.BasicPeriodRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.MasterData.BranchController",
+    "Method": "GetBranchCollectAll",
+    "RelativePath": "api/branch/getbranch-collect-all",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.MasterData.BranchController",
+    "Method": "GetBranchCollectAllActive",
+    "RelativePath": "api/branch/getbranch-collect-all-active",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.TLData.DailyWorkTimeViewController",
+    "Method": "DailyWorkTimeViewExportExcel",
+    "RelativePath": "api/dailyworktimeview/dailyworktime-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.TLData.DailyWorkTimeViewController",
+    "Method": "GetDailyWorkTimeViewByParam",
+    "RelativePath": "api/dailyworktimeview/getdailyworktime-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "workTimeReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.TimeLabor.TLData.DailyWorkTimeView.Request.DailyWorkTimeViewRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.SystemMngt.SecurityMngt.HRISLoginStatusController",
+    "Method": "GetHRISLoginHistoryByParam",
+    "RelativePath": "api/hrisloginstatus/gethrisloginhistory-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "logHisReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.SystemMngt.SecurityMngt.HRISLoginStatus.Request.HRISLoginHistoryRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.SystemMngt.SecurityMngt.HRISLoginStatusController",
+    "Method": "GetHRISNeverLoggedInByParam",
+    "RelativePath": "api/hrisloginstatus/gethrisneverloggedin-collect-byparam",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "neverLogReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.SystemMngt.SecurityMngt.HRISLoginStatus.Request.HRISNeverLoggedInRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.SystemMngt.SecurityMngt.HRISLoginStatusController",
+    "Method": "GetHRISNonLoginHistoryByParam",
+    "RelativePath": "api/hrisloginstatus/gethrisnonloginhistory-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "logHisReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.SystemMngt.SecurityMngt.HRISLoginStatus.Request.HRISLoginHistoryRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.SystemMngt.SecurityMngt.HRISLoginStatusController",
+    "Method": "HRISLoginHistoryExportExcel",
+    "RelativePath": "api/hrisloginstatus/hrisloginhistory-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "logHisReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.SystemMngt.SecurityMngt.HRISLoginStatus.Request.HRISLoginHistoryFileRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.SystemMngt.SecurityMngt.HRISLoginStatusController",
+    "Method": "HRISNeverLoggedInExportExcel",
+    "RelativePath": "api/hrisloginstatus/hrisneverloggedin-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "neverLogReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.SystemMngt.SecurityMngt.HRISLoginStatus.Request.HRISNeverLoggedInFileRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.SystemMngt.SecurityMngt.HRISLoginStatusController",
+    "Method": "HRISNonLoginHistoryExportExcel",
+    "RelativePath": "api/hrisloginstatus/hrisnonloginhistory-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nonLogReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.SystemMngt.SecurityMngt.HRISLoginStatus.Request.HRISNonLoginHistoryFileRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.TLData.OTSummaryReportController",
+    "Method": "GetOTSummaryReportDeptByParam",
+    "RelativePath": "api/otsummaryreport/getotsummaryreportdept-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "otSumRepDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.TimeLabor.TLData.OTSummaryReport.Request.OTSummaryReportRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.TLData.OTSummaryReportController",
+    "Method": "GetOTSummaryReportEmpByParam",
+    "RelativePath": "api/otsummaryreport/getotsummaryreportemp-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "otSumEmpDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.TimeLabor.TLData.OTSummaryReport.Request.OTSummaryReportEmpRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.TLData.OTSummaryReportController",
+    "Method": "GetOTSummaryReportOrgByParam",
+    "RelativePath": "api/otsummaryreport/getotsummaryreportorg-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "otSumRepDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.TimeLabor.TLData.OTSummaryReport.Request.OTSummaryReportRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.TLData.OTSummaryReportController",
+    "Method": "OTSummaryReportDeptExportExcel",
+    "RelativePath": "api/otsummaryreport/otsummaryreportdept-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "otSumDeptDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.TimeLabor.TLData.OTSummaryReport.Request.OTSummaryReportDeptFileRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.TLData.OTSummaryReportController",
+    "Method": "OTSummaryReportEmpExportExcel",
+    "RelativePath": "api/otsummaryreport/otsummaryreportemp-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "otSumEmpDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.TimeLabor.TLData.OTSummaryReport.Request.OTSummaryReportEmpFileRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.TLData.OTSummaryReportController",
+    "Method": "OTSummaryReportOrgExportExcel",
+    "RelativePath": "api/otsummaryreport/otsummaryreportorg-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "otSumOrgDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.TimeLabor.TLData.OTSummaryReport.Request.OTSummaryReportOrgFileRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.Payroll.PayrollData.PayrollRegisterController",
+    "Method": "GetPayrollRegisterByParam",
+    "RelativePath": "api/payrollregister/getpayrollregister-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payDataReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.Payroll.PayrollData.PayrollDataRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.Payroll.PayrollData.PayrollRegisterController",
+    "Method": "PayrollRegisterExportExcel",
+    "RelativePath": "api/payrollregister/payrollregister-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payRegisReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.Payroll.PayrollData.PayrollRegister.Request.PayrollRegisterFileRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.WorkfAdmin.HRInfo.PersonalSearchController",
+    "Method": "GetPersonalSearchByParam",
+    "RelativePath": "api/personalsearch/getpersonalsearch-collect-byparam",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "personalReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.WorkfAdmin.HRInfo.PersonalSearch.Request.PersonalSearchRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.WorkfAdmin.HRInfo.PersonalSearchController",
+    "Method": "PersonalSearchExportExcel",
+    "RelativePath": "api/personalsearch/personalsearch-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "perSearchReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.WorkfAdmin.HRInfo.PersonalSearch.Request.PersonalSearchFileRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.DailyWorkTime.PunchTimeCalcErrorController",
+    "Method": "GetPunchTimeNotCompCollectByParam",
+    "RelativePath": "api/punchtimecalcerror/getpunchtime-notcomp-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "periodReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.BasicPeriodRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.DailyWorkTime.PunchTimeCalcErrorController",
+    "Method": "GetPunchTypeErrorCollectByParam",
+    "RelativePath": "api/punchtimecalcerror/getpunchtype-error-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "punchReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.TimeLabor.DailyWorkTime.Request.DailyPunchTypeRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.DailyWorkTime.PunchTimeCalcErrorController",
+    "Method": "GetPunchTypeSkipCollectByParam",
+    "RelativePath": "api/punchtimecalcerror/getpunchtype-skip-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "punchReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.TimeLabor.DailyWorkTime.Request.DailyPunchTypeRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.WorkfAdmin.Retirement.RetireData.RetirementSummaryController",
+    "Method": "GetRetirementSummaryClassByParam",
+    "RelativePath": "api/retirementsummary/getretirementsummaryclass-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "retireSumDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.WorkfAdmin.Retirement.RetireData.RetirementSummary.Request.RetirementSumRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.WorkfAdmin.Retirement.RetireData.RetirementSummaryController",
+    "Method": "GetRetirementSummaryOrgByParam",
+    "RelativePath": "api/retirementsummary/getretirementsummaryorg-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "retireSumOrgDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.WorkfAdmin.Retirement.RetireData.RetirementSummary.Request.RetirementSumOrgRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.WorkfAdmin.Retirement.RetireData.RetirementSummaryController",
+    "Method": "RetirementSummaryClassExportExcel",
+    "RelativePath": "api/retirementsummary/retirementsummaryclass-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.WorkfAdmin.Retirement.RetireData.RetirementSummaryController",
+    "Method": "RetirementSummaryOrgExportExcel",
+    "RelativePath": "api/retirementsummary/retirementsummaryorg-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.Payroll.PayrollReport.SalaryByCostctController",
+    "Method": "GetSalaryCostctByParam",
+    "RelativePath": "api/salarybycostct/getsalarycostct-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payReportReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.Payroll.PayrollReport.Request.PayrollReportRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.Payroll.PayrollReport.SalaryByCostctController",
+    "Method": "SalaryCostctExportExcel",
+    "RelativePath": "api/salarybycostct/salarycostct-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "salByCostctReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.Payroll.PayrollReport.Request.SalaryByCostctFileRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.Payroll.PayrollReport.SalaryByDeptController",
+    "Method": "GetSalaryDeptByParam",
+    "RelativePath": "api/salarybydept/getsalarydept-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payReportReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.Payroll.PayrollReport.Request.PayrollReportRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.Payroll.PayrollReport.SalaryByDeptController",
+    "Method": "GetSalaryTeamByParam",
+    "RelativePath": "api/salarybydept/getsalaryteam-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payReportReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.Payroll.PayrollReport.Request.PayrollReportRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.Payroll.PayrollReport.SalaryByDeptController",
+    "Method": "SalaryDeptExportExcel",
+    "RelativePath": "api/salarybydept/salarydept-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "salByDeptReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.Payroll.PayrollReport.Request.SalaryByDeptFileRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.Payroll.PayrollReport.SalaryByDeptController",
+    "Method": "SalaryTeamExportExcel",
+    "RelativePath": "api/salarybydept/salaryteam-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "salByTeamReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.Payroll.PayrollReport.Request.SalaryByTeamFileRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.Payroll.PayrollReport.SeveranceByCostctController",
+    "Method": "GetSeveranceCostctByParam",
+    "RelativePath": "api/severancebycostct/getseverancecostct-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sevReportReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.Payroll.PayrollReport.Request.SeveranceRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.Payroll.PayrollReport.SeveranceByCostctController",
+    "Method": "SeveranceCostctExportExcel",
+    "RelativePath": "api/severancebycostct/severancecostct-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sevByCostctReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.Payroll.PayrollReport.Request.SeveranceByCostctFileRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.Payroll.PayrollReport.SeveranceByDeptController",
+    "Method": "GetSeveranceDeptByParam",
+    "RelativePath": "api/severancebydept/getseverancedept-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sevReportReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.Payroll.PayrollReport.Request.SeveranceRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.Payroll.PayrollReport.SeveranceByDeptController",
+    "Method": "GetSeveranceTeamByParam",
+    "RelativePath": "api/severancebydept/getseveranceteam-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sevReportReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.Payroll.PayrollReport.Request.SeveranceRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.Payroll.PayrollReport.SeveranceByDeptController",
+    "Method": "SeveranceDeptExportExcel",
+    "RelativePath": "api/severancebydept/severancedept-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sevByDeptReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.Payroll.PayrollReport.Request.SeveranceByDeptFileRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.Payroll.PayrollReport.SeveranceByDeptController",
+    "Method": "SeveranceTeamExportExcel",
+    "RelativePath": "api/severancebydept/severanceteam-export-excel",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sevByTeamReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.Payroll.PayrollReport.Request.SeveranceByTeamFileRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.DailyWorkTime.TimeCardViewController",
+    "Method": "GetSchedBeginSameEndTimeCollectByParam",
+    "RelativePath": "api/timecardview/getschedbeginsame-endtime-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "periodReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.BasicPeriodRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.DailyWorkTime.TimeCardViewController",
+    "Method": "GetSchedEndSameBeginTimeCollectByParam",
+    "RelativePath": "api/timecardview/getschedendsame-begintime-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "periodReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.BasicPeriodRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.DailyWorkTime.TimeCardViewController",
+    "Method": "GetSchedNotFoundCollectByParam",
+    "RelativePath": "api/timecardview/getschednotfound-collect-byperiod",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "punchReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.TimeLabor.DailyWorkTime.Request.DailyPunchTypeRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.ResponseNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.ReportData.TimeLabor.TLData.TLPersonalSearchController",
+    "Method": "TLPersonalSearchExportPdf",
+    "RelativePath": "api/tlpersonalsearch/tlpersonalsearch-export-pdf",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "workTimeReqDTO",
+        "Type": "HRReportServer.Business.Models.DTO.ReportData.TimeLabor.TLData.DailyWorkTimeView.Request.DailyWorkTimeFileRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HRReportServer.WebApi.Controllers.Administration.UserController",
+    "Method": "Signin",
+    "RelativePath": "api/user/signin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "requestDTO",
+        "Type": "HRReportServer.Business.Models.DTO.Administration.AuthenticateRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "HRReportServer.Business.RequestHandlers.UserNotification",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+# Please refer https://aka.ms/HTTPSinContainer on how to setup an https developer certificate for your ASP.NET Core service.
+
+services:
+#  clientapp:
+#    build: ./clientapp
+#    ports:
+#      - "7001:80"
+#    depends_on:
+#      - hrreportserverwebapi
+#    restart: always
+
+  hrreportserverwebapi:
+    image: hrreportserver:latest
+    container_name: hrreportserver
+    build:
+      context: .
+      dockerfile: ./HRReportServer/HRReportServer.WebApi/Dockerfile
+    ports:
+      - 7000:8080
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development #172.16.206.30 Server=host.docker.internal
+      - ConnectionStrings__DefaultConnection=Server=172.16.200.26,1433;Database=MyDB;User Id=sa;Password=itjx2025;Integrated Security=false;TrustServerCertificate=true
+      #- ASPNETCORE_Kestrel__Certificates__Default__Password=N7c19N11
+      #- ASPNETCORE_Kestrel__Certificates__Default__Path=/HRReportServer.WebApi/https/hrreport-server.pfx
+    restart: always
+    networks:
+      - hrreport-net
+
+networks:
+  hrreport-net:
+    driver: bridge

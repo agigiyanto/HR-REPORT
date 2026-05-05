@@ -1,0 +1,6269 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "HRReportServer",
+    "description": "Human Resource Information System Report",
+    "version": "HRReportServer v1"
+  },
+  "paths": {
+    "/api/abnormalpunchtime/getabnormalfiveteen-collect-byperiod": {
+      "post": {
+        "tags": [
+          "AbnormalPunchTime"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyPunchTypeRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyPunchTypeRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyPunchTypeRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyPunchTypeRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/absenteeismreport/getabsenteeismreport-collect-byperiod": {
+      "post": {
+        "tags": [
+          "AbsenteeismReport"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismRepRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismRepRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismRepRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismRepRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/absenteeismreport/getabsenteeismreport01-collect-byperiod": {
+      "post": {
+        "tags": [
+          "AbsenteeismReport"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismRepEmpRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismRepEmpRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismRepEmpRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismRepEmpRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/absenteeismreport/absenteeismreport-export-excel": {
+      "post": {
+        "tags": [
+          "AbsenteeismReport"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/absenteeismsummary/getabsenteeismsummaryacm-collect-byperiod": {
+      "post": {
+        "tags": [
+          "AbsenteeismSummary"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismSumRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismSumRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismSumRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismSumRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/absenteeismsummary/getabsenteeismsummaryacm01-collect-byperiod": {
+      "post": {
+        "tags": [
+          "AbsenteeismSummary"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismSumDtRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismSumDtRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismSumDtRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismSumDtRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/absenteeismsummary/getabsenteeismsummarycon-collect-byperiod": {
+      "post": {
+        "tags": [
+          "AbsenteeismSummary"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismSumRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismSumRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismSumRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismSumRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/absenteeismsummary/getabsenteeismsummarycon01-collect-byperiod": {
+      "post": {
+        "tags": [
+          "AbsenteeismSummary"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismSumDtRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismSumDtRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismSumDtRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbsenteeismSumDtRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/absenteeismsummary/absenteeismsummaryacm-export-excel": {
+      "post": {
+        "tags": [
+          "AbsenteeismSummary"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/absenteeismsummary/absenteeismsummarycon-export-excel": {
+      "post": {
+        "tags": [
+          "AbsenteeismSummary"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/absentnoreason/getabsentnoreason-collect-byperiod": {
+      "post": {
+        "tags": [
+          "AbsentNoReason"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/BasicPeriodRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BasicPeriodRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BasicPeriodRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/BasicPeriodRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/branch/getbranch-collect-all": {
+      "get": {
+        "tags": [
+          "Branch"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/branch/getbranch-collect-all-active": {
+      "get": {
+        "tags": [
+          "Branch"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/dailyworktimeview/getdailyworktime-collect-byperiod": {
+      "post": {
+        "tags": [
+          "DailyWorkTimeView"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyWorkTimeViewRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyWorkTimeViewRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyWorkTimeViewRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyWorkTimeViewRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/dailyworktimeview/dailyworktime-export-excel": {
+      "post": {
+        "tags": [
+          "DailyWorkTimeView"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/hrisloginstatus/gethrisloginhistory-collect-byperiod": {
+      "post": {
+        "tags": [
+          "HRISLoginStatus"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISLoginHistoryRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISLoginHistoryRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISLoginHistoryRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISLoginHistoryRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/hrisloginstatus/gethrisnonloginhistory-collect-byperiod": {
+      "post": {
+        "tags": [
+          "HRISLoginStatus"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISLoginHistoryRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISLoginHistoryRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISLoginHistoryRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISLoginHistoryRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/hrisloginstatus/gethrisneverloggedin-collect-byparam": {
+      "post": {
+        "tags": [
+          "HRISLoginStatus"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISNeverLoggedInRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISNeverLoggedInRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISNeverLoggedInRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISNeverLoggedInRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/hrisloginstatus/hrisloginhistory-export-excel": {
+      "post": {
+        "tags": [
+          "HRISLoginStatus"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISLoginHistoryFileRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISLoginHistoryFileRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISLoginHistoryFileRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISLoginHistoryFileRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/hrisloginstatus/hrisnonloginhistory-export-excel": {
+      "post": {
+        "tags": [
+          "HRISLoginStatus"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISNonLoginHistoryFileRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISNonLoginHistoryFileRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISNonLoginHistoryFileRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISNonLoginHistoryFileRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/hrisloginstatus/hrisneverloggedin-export-excel": {
+      "post": {
+        "tags": [
+          "HRISLoginStatus"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISNeverLoggedInFileRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISNeverLoggedInFileRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISNeverLoggedInFileRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/HRISNeverLoggedInFileRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/otsummaryreport/getotsummaryreportemp-collect-byperiod": {
+      "post": {
+        "tags": [
+          "OTSummaryReport"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportEmpRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportEmpRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportEmpRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportEmpRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/otsummaryreport/getotsummaryreportdept-collect-byperiod": {
+      "post": {
+        "tags": [
+          "OTSummaryReport"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/otsummaryreport/getotsummaryreportorg-collect-byperiod": {
+      "post": {
+        "tags": [
+          "OTSummaryReport"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/otsummaryreport/otsummaryreportemp-export-excel": {
+      "post": {
+        "tags": [
+          "OTSummaryReport"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportEmpFileRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportEmpFileRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportEmpFileRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportEmpFileRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/otsummaryreport/otsummaryreportdept-export-excel": {
+      "post": {
+        "tags": [
+          "OTSummaryReport"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportDeptFileRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportDeptFileRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportDeptFileRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportDeptFileRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/otsummaryreport/otsummaryreportorg-export-excel": {
+      "post": {
+        "tags": [
+          "OTSummaryReport"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportOrgFileRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportOrgFileRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportOrgFileRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/OTSummaryReportOrgFileRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/payrollregister/getpayrollregister-collect-byperiod": {
+      "post": {
+        "tags": [
+          "PayrollRegister"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollDataRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollDataRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollDataRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollDataRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/payrollregister/payrollregister-export-excel": {
+      "post": {
+        "tags": [
+          "PayrollRegister"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollRegisterFileRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollRegisterFileRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollRegisterFileRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollRegisterFileRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/personalsearch/getpersonalsearch-collect-byparam": {
+      "post": {
+        "tags": [
+          "PersonalSearch"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PersonalSearchRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PersonalSearchRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PersonalSearchRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PersonalSearchRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/personalsearch/personalsearch-export-excel": {
+      "post": {
+        "tags": [
+          "PersonalSearch"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PersonalSearchFileRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PersonalSearchFileRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PersonalSearchFileRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PersonalSearchFileRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/punchtimecalcerror/getpunchtype-error-collect-byperiod": {
+      "post": {
+        "tags": [
+          "PunchTimeCalcError"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyPunchTypeRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyPunchTypeRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyPunchTypeRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyPunchTypeRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/punchtimecalcerror/getpunchtype-skip-collect-byperiod": {
+      "post": {
+        "tags": [
+          "PunchTimeCalcError"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyPunchTypeRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyPunchTypeRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyPunchTypeRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyPunchTypeRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/punchtimecalcerror/getpunchtime-notcomp-collect-byperiod": {
+      "post": {
+        "tags": [
+          "PunchTimeCalcError"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/BasicPeriodRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BasicPeriodRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BasicPeriodRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/BasicPeriodRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/retirementsummary/getretirementsummaryclass-collect-byperiod": {
+      "post": {
+        "tags": [
+          "RetirementSummary"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RetirementSumRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RetirementSumRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RetirementSumRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RetirementSumRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/retirementsummary/getretirementsummaryorg-collect-byperiod": {
+      "post": {
+        "tags": [
+          "RetirementSummary"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RetirementSumOrgRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RetirementSumOrgRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RetirementSumOrgRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RetirementSumOrgRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/retirementsummary/retirementsummaryclass-export-excel": {
+      "post": {
+        "tags": [
+          "RetirementSummary"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/retirementsummary/retirementsummaryorg-export-excel": {
+      "post": {
+        "tags": [
+          "RetirementSummary"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/salarybycostct/getsalarycostct-collect-byperiod": {
+      "post": {
+        "tags": [
+          "SalaryByCostct"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollReportRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollReportRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollReportRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollReportRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/salarybycostct/salarycostct-export-excel": {
+      "post": {
+        "tags": [
+          "SalaryByCostct"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SalaryByCostctFileRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SalaryByCostctFileRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SalaryByCostctFileRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SalaryByCostctFileRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/salarybydept/getsalarydept-collect-byperiod": {
+      "post": {
+        "tags": [
+          "SalaryByDept"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollReportRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollReportRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollReportRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollReportRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/salarybydept/getsalaryteam-collect-byperiod": {
+      "post": {
+        "tags": [
+          "SalaryByDept"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollReportRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollReportRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollReportRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PayrollReportRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/salarybydept/salarydept-export-excel": {
+      "post": {
+        "tags": [
+          "SalaryByDept"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SalaryByDeptFileRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SalaryByDeptFileRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SalaryByDeptFileRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SalaryByDeptFileRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/salarybydept/salaryteam-export-excel": {
+      "post": {
+        "tags": [
+          "SalaryByDept"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SalaryByTeamFileRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SalaryByTeamFileRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SalaryByTeamFileRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SalaryByTeamFileRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/severancebycostct/getseverancecostct-collect-byperiod": {
+      "post": {
+        "tags": [
+          "SeveranceByCostct"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/severancebycostct/severancecostct-export-excel": {
+      "post": {
+        "tags": [
+          "SeveranceByCostct"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceByCostctFileRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceByCostctFileRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceByCostctFileRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceByCostctFileRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/severancebydept/getseverancedept-collect-byperiod": {
+      "post": {
+        "tags": [
+          "SeveranceByDept"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/severancebydept/getseveranceteam-collect-byperiod": {
+      "post": {
+        "tags": [
+          "SeveranceByDept"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/severancebydept/severancedept-export-excel": {
+      "post": {
+        "tags": [
+          "SeveranceByDept"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceByDeptFileRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceByDeptFileRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceByDeptFileRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceByDeptFileRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/severancebydept/severanceteam-export-excel": {
+      "post": {
+        "tags": [
+          "SeveranceByDept"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceByTeamFileRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceByTeamFileRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceByTeamFileRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SeveranceByTeamFileRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/timecardview/getschednotfound-collect-byperiod": {
+      "post": {
+        "tags": [
+          "TimeCardView"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyPunchTypeRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyPunchTypeRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyPunchTypeRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyPunchTypeRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/timecardview/getschedbeginsame-endtime-collect-byperiod": {
+      "post": {
+        "tags": [
+          "TimeCardView"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/BasicPeriodRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BasicPeriodRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BasicPeriodRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/BasicPeriodRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/timecardview/getschedendsame-begintime-collect-byperiod": {
+      "post": {
+        "tags": [
+          "TimeCardView"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/BasicPeriodRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BasicPeriodRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BasicPeriodRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/BasicPeriodRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResponseNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/tlpersonalsearch/tlpersonalsearch-export-pdf": {
+      "post": {
+        "tags": [
+          "TLPersonalSearch"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyWorkTimeFileRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyWorkTimeFileRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyWorkTimeFileRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/DailyWorkTimeFileRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/user/signin": {
+      "post": {
+        "tags": [
+          "User"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json-patch+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthenticateRequestDTO"
+              }
+            },
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthenticateRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthenticateRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AuthenticateRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserNotification"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserNotification"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserNotification"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AbsenteeismRepEmpRequestDTO": {
+        "required": [
+          "branchID",
+          "personID",
+          "punchDate1",
+          "punchDate2",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "punchDate1": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "punchDate2": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "personID": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string",
+            "default": ""
+          },
+          "hrStatus": {
+            "maxLength": 1,
+            "type": "string",
+            "default": "A",
+            "nullable": true
+          },
+          "workStatus": {
+            "maxLength": 100,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AbsenteeismRepRequestDTO": {
+        "required": [
+          "branchID",
+          "personID",
+          "punchDate1",
+          "punchDate2",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "punchDate1": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "punchDate2": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "personID": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string",
+            "default": ""
+          },
+          "hrStatus": {
+            "maxLength": 1,
+            "type": "string",
+            "default": "A",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AbsenteeismSumDtRequestDTO": {
+        "required": [
+          "branchID",
+          "personID",
+          "punchDate1",
+          "punchDate2",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "punchDate1": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "punchDate2": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "personID": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string",
+            "default": ""
+          },
+          "hrStatus": {
+            "maxLength": 1,
+            "type": "string",
+            "default": "A",
+            "nullable": true
+          },
+          "absent": {
+            "maxLength": 100,
+            "type": "string",
+            "default": "",
+            "nullable": true
+          },
+          "empNo": {
+            "maxLength": 6,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AbsenteeismSumRequestDTO": {
+        "required": [
+          "branchID",
+          "personID",
+          "punchDate1",
+          "punchDate2",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "punchDate1": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "punchDate2": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "personID": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string",
+            "default": ""
+          },
+          "hrStatus": {
+            "maxLength": 1,
+            "type": "string",
+            "default": "A",
+            "nullable": true
+          },
+          "absent": {
+            "maxLength": 100,
+            "type": "string",
+            "default": "",
+            "nullable": true
+          },
+          "absCnt1": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "absCnt2": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "isUp": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "AuthenticateRequestDTO": {
+        "required": [
+          "password",
+          "user_ID"
+        ],
+        "type": "object",
+        "properties": {
+          "user_ID": {
+            "maxLength": 20,
+            "minLength": 0,
+            "type": "string",
+            "default": "ITADMIN"
+          },
+          "password": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "default": ""
+          }
+        },
+        "additionalProperties": false
+      },
+      "AuthenticateUserDTO": {
+        "type": "object",
+        "properties": {
+          "user_ID": {
+            "type": "string",
+            "nullable": true
+          },
+          "userName": {
+            "type": "string",
+            "nullable": true
+          },
+          "branch_ID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "branch_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "branch_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "chgPassword": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "BasicPeriodRequestDTO": {
+        "required": [
+          "branchID",
+          "punchDate1",
+          "punchDate2",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "punchDate1": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "punchDate2": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "DailyPunchTypeRequestDTO": {
+        "required": [
+          "branchID",
+          "punchDate1",
+          "punchDate2",
+          "punchType",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "punchDate1": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "punchDate2": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "punchType": {
+            "maxLength": 10,
+            "minLength": 1,
+            "type": "string",
+            "default": ""
+          }
+        },
+        "additionalProperties": false
+      },
+      "DailyWorkTimeFileRequestDTO": {
+        "type": "object",
+        "properties": {
+          "documentFiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DailyWorkTimeViewDTO"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "DailyWorkTimeViewDTO": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string",
+            "nullable": true
+          },
+          "tl_Date": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "empID": {
+            "type": "string",
+            "nullable": true
+          },
+          "empNo": {
+            "type": "string",
+            "nullable": true
+          },
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "dept_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "dept_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Cd": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "gender": {
+            "type": "string",
+            "nullable": true
+          },
+          "job_Post_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "sched_ID": {
+            "type": "string",
+            "nullable": true
+          },
+          "rotation_ID": {
+            "type": "string",
+            "nullable": true
+          },
+          "shift_ID": {
+            "type": "string",
+            "nullable": true
+          },
+          "shift_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "shift_Cd": {
+            "type": "string",
+            "nullable": true
+          },
+          "shift_Type": {
+            "type": "string",
+            "nullable": true
+          },
+          "offset_Min": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "work_Status": {
+            "type": "string",
+            "nullable": true
+          },
+          "work_Status_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "closed_Flag": {
+            "type": "string",
+            "nullable": true
+          },
+          "sched_Begin_Time": {
+            "type": "string",
+            "nullable": true
+          },
+          "begin_Time": {
+            "type": "string",
+            "nullable": true
+          },
+          "begin_Status": {
+            "type": "string",
+            "nullable": true
+          },
+          "sched_End_Time": {
+            "type": "string",
+            "nullable": true
+          },
+          "end_Time": {
+            "type": "string",
+            "nullable": true
+          },
+          "end_Status": {
+            "type": "string",
+            "nullable": true
+          },
+          "week_Base": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "week_OT": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "nor_OT_15": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "nor_OT_20": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "hol_OT_20": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "hol_OT_30": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "hol_OT_40": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "late_Time": {
+            "type": "string",
+            "nullable": true
+          },
+          "early_Time": {
+            "type": "string",
+            "nullable": true
+          },
+          "meal": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "ps": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "DailyWorkTimeViewRequestDTO": {
+        "required": [
+          "branchID",
+          "personID",
+          "punchDate1",
+          "punchDate2",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "punchDate1": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "punchDate2": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "personID": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string",
+            "default": ""
+          },
+          "hrStatus": {
+            "maxLength": 1,
+            "type": "string",
+            "default": "A",
+            "nullable": true
+          },
+          "empNo": {
+            "maxLength": 6,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "HRISLoginHistoryDTO": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string",
+            "nullable": true
+          },
+          "action_Dt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "userID": {
+            "type": "string",
+            "nullable": true
+          },
+          "userNm": {
+            "type": "string",
+            "nullable": true
+          },
+          "empID": {
+            "type": "string",
+            "nullable": true
+          },
+          "empNo": {
+            "type": "string",
+            "nullable": true
+          },
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "dept_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "dept_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Cd": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "gender": {
+            "type": "string",
+            "nullable": true
+          },
+          "job_Post_Nm": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "HRISLoginHistoryFileRequestDTO": {
+        "type": "object",
+        "properties": {
+          "documentFiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/HRISLoginHistoryDTO"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "HRISLoginHistoryRequestDTO": {
+        "required": [
+          "actionDate1",
+          "actionDate2",
+          "branchID",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "personID": {
+            "maxLength": 50,
+            "type": "string",
+            "default": "",
+            "nullable": true
+          },
+          "actionDate1": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "actionDate2": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "hrStatus": {
+            "maxLength": 1,
+            "type": "string",
+            "default": "A",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "HRISNeverLoggedInDTO": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string",
+            "nullable": true
+          },
+          "userID": {
+            "type": "string",
+            "nullable": true
+          },
+          "userNm": {
+            "type": "string",
+            "nullable": true
+          },
+          "empID": {
+            "type": "string",
+            "nullable": true
+          },
+          "empNo": {
+            "type": "string",
+            "nullable": true
+          },
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "dept_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "dept_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Cd": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "gender": {
+            "type": "string",
+            "nullable": true
+          },
+          "job_Post_Nm": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "HRISNeverLoggedInFileRequestDTO": {
+        "type": "object",
+        "properties": {
+          "documentFiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/HRISNeverLoggedInDTO"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "HRISNeverLoggedInRequestDTO": {
+        "required": [
+          "branchID",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "personID": {
+            "maxLength": 50,
+            "type": "string",
+            "default": "",
+            "nullable": true
+          },
+          "hrStatus": {
+            "maxLength": 1,
+            "type": "string",
+            "default": "A",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "HRISNonLoginHistoryDTO": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string",
+            "nullable": true
+          },
+          "action_Dt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "userID": {
+            "type": "string",
+            "nullable": true
+          },
+          "userNm": {
+            "type": "string",
+            "nullable": true
+          },
+          "empID": {
+            "type": "string",
+            "nullable": true
+          },
+          "empNo": {
+            "type": "string",
+            "nullable": true
+          },
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "dept_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "dept_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Cd": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "gender": {
+            "type": "string",
+            "nullable": true
+          },
+          "job_Post_Nm": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "HRISNonLoginHistoryFileRequestDTO": {
+        "type": "object",
+        "properties": {
+          "documentFiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/HRISNonLoginHistoryDTO"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "OTSummaryReportDeptDTO": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string",
+            "nullable": true
+          },
+          "payym": {
+            "type": "string",
+            "nullable": true
+          },
+          "dept_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "dept_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "basic_OT": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT150_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT150_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT200_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT200_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT300_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT300_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT400_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT400_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OTTot_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OTTot_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT150_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT150_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT200_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT200_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT300_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT300_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT400_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT400_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OTTot_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OTTot_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "diff_OT_150_Hrs": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_200_Hrs": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_300_Hrs": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_400_Hrs": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_150_Amt": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_200_Amt": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_300_Amt": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_400_Amt": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "OTSummaryReportDeptFileRequestDTO": {
+        "required": [
+          "punchDate1",
+          "punchDate2"
+        ],
+        "type": "object",
+        "properties": {
+          "punchDate1": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "punchDate2": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "documentFiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/OTSummaryReportDeptDTO"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "OTSummaryReportEmpDTO": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string",
+            "nullable": true
+          },
+          "payym": {
+            "type": "string",
+            "nullable": true
+          },
+          "empID": {
+            "type": "string",
+            "nullable": true
+          },
+          "empNo": {
+            "type": "string",
+            "nullable": true
+          },
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "dept_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "dept_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Cd": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "hr_Status_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "basic_OT": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT150_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT150_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT200_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT200_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT300_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT300_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT400_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT400_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OTTot_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OTTot_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT150_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT150_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT200_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT200_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT300_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT300_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT400_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT400_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OTTot_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OTTot_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "diff_OT_150_Hrs": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_200_Hrs": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_300_Hrs": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_400_Hrs": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_150_Amt": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_200_Amt": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_300_Amt": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_400_Amt": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "OTSummaryReportEmpFileRequestDTO": {
+        "required": [
+          "punchDate1",
+          "punchDate2"
+        ],
+        "type": "object",
+        "properties": {
+          "punchDate1": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "punchDate2": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "documentFiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/OTSummaryReportEmpDTO"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "OTSummaryReportEmpRequestDTO": {
+        "required": [
+          "branchID",
+          "personID",
+          "punchDate1",
+          "punchDate2",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "punchDate1": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "punchDate2": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "personID": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string",
+            "default": ""
+          },
+          "hrStatus": {
+            "maxLength": 1,
+            "type": "string",
+            "default": "A",
+            "nullable": true
+          },
+          "currency": {
+            "maxLength": 3,
+            "type": "string",
+            "nullable": true
+          },
+          "empNo": {
+            "maxLength": 6,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "OTSummaryReportOrgDTO": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string",
+            "nullable": true
+          },
+          "payym": {
+            "type": "string",
+            "nullable": true
+          },
+          "dept_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "dept_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Cd": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "basic_OT": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT150_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT150_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT200_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT200_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT300_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT300_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT400_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OT400_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OTTot_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "exp_OTTot_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT150_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT150_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT200_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT200_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT300_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT300_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT400_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OT400_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OTTot_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "act_OTTot_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "diff_OT_150_Hrs": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_200_Hrs": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_300_Hrs": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_400_Hrs": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_150_Amt": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_200_Amt": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_300_Amt": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "diff_OT_400_Amt": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "OTSummaryReportOrgFileRequestDTO": {
+        "required": [
+          "punchDate1",
+          "punchDate2"
+        ],
+        "type": "object",
+        "properties": {
+          "punchDate1": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "punchDate2": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "documentFiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/OTSummaryReportOrgDTO"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "OTSummaryReportRequestDTO": {
+        "required": [
+          "branchID",
+          "personID",
+          "punchDate1",
+          "punchDate2",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "punchDate1": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "punchDate2": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "personID": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string",
+            "default": ""
+          },
+          "hrStatus": {
+            "maxLength": 1,
+            "type": "string",
+            "default": "A",
+            "nullable": true
+          },
+          "currency": {
+            "maxLength": 3,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PayrollDataRequestDTO": {
+        "required": [
+          "branchID",
+          "payGroup",
+          "payType",
+          "ppayym",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "ppayym": {
+            "maxLength": 7,
+            "minLength": 1,
+            "type": "string"
+          },
+          "payType": {
+            "maxLength": 10,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT10"
+          },
+          "payGroup": {
+            "maxLength": 10,
+            "minLength": 1,
+            "type": "string",
+            "default": "0"
+          },
+          "empNo": {
+            "maxLength": 6,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PayrollRegisterDTO": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string",
+            "nullable": true
+          },
+          "payym": {
+            "type": "string",
+            "nullable": true
+          },
+          "payType": {
+            "type": "string",
+            "nullable": true
+          },
+          "payVer": {
+            "type": "string",
+            "nullable": true
+          },
+          "empID": {
+            "type": "string",
+            "nullable": true
+          },
+          "empNo": {
+            "type": "string",
+            "nullable": true
+          },
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "dept_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "dept_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Cd": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "costct": {
+            "type": "string",
+            "nullable": true
+          },
+          "costct_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "gender": {
+            "type": "string",
+            "nullable": true
+          },
+          "job_Post_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "job_Code_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "emp_Type_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "grpHireDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "hireDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "retireDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "hr_Status_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "hr_Type_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "iE_Pph_Flag": {
+            "type": "string",
+            "nullable": true
+          },
+          "pay_Grp_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "sal_Plan_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "tax_Status_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "nid": {
+            "type": "string",
+            "nullable": true
+          },
+          "bank_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "bank_Acc_No": {
+            "type": "string",
+            "nullable": true
+          },
+          "base1_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "ernTot_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "dedTot_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "net_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "basic_Sal": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "tunj_Jab": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "house_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "trans_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "shift_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT150_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT200_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT300_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT400_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "sal_Adj": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "buss_Trip": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "driver_Incen": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "msrt_Incen": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "other_Incen": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "meal_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "absn_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "prop_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "early_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "sick_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "cost_Save_Incen": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JP_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JHT_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_Health_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JKM_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JKK_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "tax_Incm": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JP_Emp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JHT_Emp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_Health_Emp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "union_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "infaq_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "mand_Coop": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "comp_Loan": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "dtp_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "month_Days": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "job_Days": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "job_Days_Act": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "holidays": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "nor_Shift_Days": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "shift1_Days": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "shift2_Days": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "shift3_Days": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "shift2_Days_All": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "shift3_Days_All": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "paid_Abs_Days": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "unpaid_Abs_Days": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "late_No_Permit": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "late_Permit_Over": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "without_Leave_Days": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "real_Abs_Days": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "alternative_Days": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bic_Ded_Days": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "alw_Ded_Days": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "att_Ded_Days": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "weekdays_Out": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "long_Sick_Seq": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "legal_Days": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT150_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT200_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT200_Hol": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT300_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT400_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oTtot_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "late_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "go_Out_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "early_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "used_Annual_Days": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "man_Hrs": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "dtp_Flag": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PayrollRegisterFileRequestDTO": {
+        "type": "object",
+        "properties": {
+          "documentFiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PayrollRegisterDTO"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PayrollReportRequestDTO": {
+        "required": [
+          "bank",
+          "branchID",
+          "payType",
+          "ppayym",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "ppayym": {
+            "maxLength": 7,
+            "minLength": 1,
+            "type": "string"
+          },
+          "payType": {
+            "maxLength": 10,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT10"
+          },
+          "bank": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "PersonalSearchDTO": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string",
+            "nullable": true
+          },
+          "personID": {
+            "type": "string",
+            "nullable": true
+          },
+          "empID": {
+            "type": "string",
+            "nullable": true
+          },
+          "empNo": {
+            "type": "string",
+            "nullable": true
+          },
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "dept_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "dept_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Cd": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "gender": {
+            "type": "string",
+            "nullable": true
+          },
+          "job_Post_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "birthDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "age": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "birthPlace": {
+            "type": "string",
+            "nullable": true
+          },
+          "emp_Status_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "hireDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "retireDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "working_Period": {
+            "type": "string",
+            "nullable": true
+          },
+          "family_Card": {
+            "type": "string",
+            "nullable": true
+          },
+          "nid": {
+            "type": "string",
+            "nullable": true
+          },
+          "phone": {
+            "type": "string",
+            "nullable": true
+          },
+          "prmnt_Address": {
+            "type": "string",
+            "nullable": true
+          },
+          "rt": {
+            "type": "string",
+            "nullable": true
+          },
+          "rw": {
+            "type": "string",
+            "nullable": true
+          },
+          "village": {
+            "type": "string",
+            "nullable": true
+          },
+          "district": {
+            "type": "string",
+            "nullable": true
+          },
+          "region": {
+            "type": "string",
+            "nullable": true
+          },
+          "province": {
+            "type": "string",
+            "nullable": true
+          },
+          "postal_Code": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "postal_Hris": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "payment_Class": {
+            "type": "string",
+            "nullable": true
+          },
+          "tax_Status_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "pers_Tax_Cd": {
+            "type": "string",
+            "nullable": true
+          },
+          "bpjS_Kes_No": {
+            "type": "string",
+            "nullable": true
+          },
+          "bpjS_Tk_No": {
+            "type": "string",
+            "nullable": true
+          },
+          "bank_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "bank_Acc_No": {
+            "type": "string",
+            "nullable": true
+          },
+          "bank_Acc_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "union_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "martial_St": {
+            "type": "string",
+            "nullable": true
+          },
+          "religion": {
+            "type": "string",
+            "nullable": true
+          },
+          "education": {
+            "type": "string",
+            "nullable": true
+          },
+          "iE_Pph_Flag": {
+            "type": "string",
+            "nullable": true
+          },
+          "mother": {
+            "type": "string",
+            "nullable": true
+          },
+          "retire_Class": {
+            "type": "string",
+            "nullable": true
+          },
+          "costct": {
+            "type": "string",
+            "nullable": true
+          },
+          "costct_Nm": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PersonalSearchFileRequestDTO": {
+        "type": "object",
+        "properties": {
+          "documentFiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PersonalSearchDTO"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PersonalSearchRequestDTO": {
+        "required": [
+          "branchID",
+          "hrStatus",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "personID": {
+            "maxLength": 50,
+            "type": "string",
+            "default": "",
+            "nullable": true
+          },
+          "hrStatus": {
+            "maxLength": 1,
+            "minLength": 1,
+            "type": "string",
+            "default": "A"
+          },
+          "hireDate1": {
+            "maxLength": 10,
+            "type": "string",
+            "default": "",
+            "nullable": true
+          },
+          "hireDate2": {
+            "maxLength": 10,
+            "type": "string",
+            "default": "",
+            "nullable": true
+          },
+          "retireDate1": {
+            "maxLength": 10,
+            "type": "string",
+            "default": "",
+            "nullable": true
+          },
+          "retireDate2": {
+            "maxLength": 10,
+            "type": "string",
+            "default": "",
+            "nullable": true
+          },
+          "prodWorker": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ResponseNotification": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "message": {
+            "type": "string",
+            "nullable": true
+          },
+          "data": {
+            "nullable": true
+          },
+          "isSuccess": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "RetirementSumOrgRequestDTO": {
+        "required": [
+          "branchID",
+          "retireDate1",
+          "retireDate2",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "personID": {
+            "maxLength": 50,
+            "type": "string",
+            "default": "",
+            "nullable": true
+          },
+          "retireDate1": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "retireDate2": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "retireCode": {
+            "maxLength": 5,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RetirementSumRequestDTO": {
+        "required": [
+          "branchID",
+          "retireDate1",
+          "retireDate2",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "personID": {
+            "maxLength": 50,
+            "type": "string",
+            "default": "",
+            "nullable": true
+          },
+          "retireDate1": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "retireDate2": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "SalaryByCostctDTO": {
+        "type": "object",
+        "properties": {
+          "costct_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "cnt": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "ernTot_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "dedTot_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "net_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "basic_Sal": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "tunj_Jab": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "house_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "trans_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "shift_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT150_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT200_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT300_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT400_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "sal_Adj": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "buss_Trip": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "driver_Incen": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "msrt_Incen": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "other_Incen": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "meal_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "absn_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "prop_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "early_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "sick_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JP_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JHT_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_Health_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JKM_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JKK_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "tax_Incm": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JP_Emp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JHT_Emp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_Health_Emp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "union_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "infaq_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "mand_Coop": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "comp_Loan": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "dtp_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SalaryByCostctFileRequestDTO": {
+        "required": [
+          "bank",
+          "branchID",
+          "payType",
+          "ppayym",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "ppayym": {
+            "maxLength": 7,
+            "minLength": 1,
+            "type": "string"
+          },
+          "payType": {
+            "maxLength": 10,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT10"
+          },
+          "bank": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "documentFiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SalaryByCostctDTO"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SalaryByDeptDTO": {
+        "type": "object",
+        "properties": {
+          "dept_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "cnt": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "ernTot_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "dedTot_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "net_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "basic_Sal": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "tunj_Jab": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "house_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "trans_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "shift_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT150_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT200_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT300_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT400_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "sal_Adj": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "buss_Trip": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "driver_Incen": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "msrt_Incen": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "other_Incen": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "meal_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "absn_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "prop_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "early_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "sick_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JP_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JHT_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_Health_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JKM_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JKK_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "tax_Incm": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JP_Emp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JHT_Emp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_Health_Emp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "union_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "infaq_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "mand_Coop": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "comp_Loan": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "dtp_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SalaryByDeptFileRequestDTO": {
+        "required": [
+          "bank",
+          "branchID",
+          "payType",
+          "ppayym",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "ppayym": {
+            "maxLength": 7,
+            "minLength": 1,
+            "type": "string"
+          },
+          "payType": {
+            "maxLength": 10,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT10"
+          },
+          "bank": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "documentFiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SalaryByDeptDTO"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SalaryByTeamDTO": {
+        "type": "object",
+        "properties": {
+          "dept_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Cd": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "cnt": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "ernTot_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "dedTot_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "net_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "basic_Sal": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "tunj_Jab": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "house_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "trans_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "shift_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT150_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT200_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT300_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT400_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "sal_Adj": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "buss_Trip": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "driver_Incen": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "msrt_Incen": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "other_Incen": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "meal_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "absn_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "prop_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "early_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "sick_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JP_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JHT_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_Health_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JKM_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JKK_Comp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "tax_Incm": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JP_Emp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JHT_Emp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_Health_Emp": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "union_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "infaq_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "mand_Coop": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "comp_Loan": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "dtp_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SalaryByTeamFileRequestDTO": {
+        "required": [
+          "bank",
+          "branchID",
+          "payType",
+          "ppayym",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "ppayym": {
+            "maxLength": 7,
+            "minLength": 1,
+            "type": "string"
+          },
+          "payType": {
+            "maxLength": 10,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT10"
+          },
+          "bank": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "documentFiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SalaryByTeamDTO"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SeveranceByCostctDTO": {
+        "type": "object",
+        "properties": {
+          "costct_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "cnt": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "severance_Pay": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "long_Service_Pay": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "compen_For_Losses": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "annual_Leave": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "shift_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "other_Incen": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "trans_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "severance_Total": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "remaining_Wages": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT150_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT200_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT300_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT400_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "overtime_Total": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "early_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "borr_Leave_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "wages_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "total": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_Health": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JP": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "ppH21_Severance": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "ppH21_Salary": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "comp_Loan": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "netto": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SeveranceByCostctFileRequestDTO": {
+        "required": [
+          "bank",
+          "branchID",
+          "personID",
+          "ppayym",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "ppayym": {
+            "maxLength": 7,
+            "minLength": 1,
+            "type": "string"
+          },
+          "personID": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string",
+            "default": ""
+          },
+          "bank": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "documentFiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SeveranceByCostctDTO"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SeveranceByDeptDTO": {
+        "type": "object",
+        "properties": {
+          "dept_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "cnt": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "severance_Pay": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "long_Service_Pay": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "compen_For_Losses": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "annual_Leave": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "shift_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "other_Incen": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "trans_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "severance_Total": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "remaining_Wages": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT150_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT200_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT300_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT400_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "overtime_Total": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "early_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "borr_Leave_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "wages_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "total": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_Health": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JP": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "ppH21_Severance": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "ppH21_Salary": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "comp_Loan": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "netto": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SeveranceByDeptFileRequestDTO": {
+        "required": [
+          "bank",
+          "branchID",
+          "personID",
+          "ppayym",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "ppayym": {
+            "maxLength": 7,
+            "minLength": 1,
+            "type": "string"
+          },
+          "personID": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string",
+            "default": ""
+          },
+          "bank": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "documentFiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SeveranceByDeptDTO"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SeveranceByTeamDTO": {
+        "type": "object",
+        "properties": {
+          "dept_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Cd": {
+            "type": "string",
+            "nullable": true
+          },
+          "org_Nm": {
+            "type": "string",
+            "nullable": true
+          },
+          "cnt": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "severance_Pay": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "long_Service_Pay": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "compen_For_Losses": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "annual_Leave": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "shift_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "other_Incen": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "trans_Allow": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "severance_Total": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "remaining_Wages": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT150_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT200_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT300_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "oT400_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "overtime_Total": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "early_Ded": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "borr_Leave_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "wages_Amt": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "total": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_Health": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "bpjS_JP": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "ppH21_Severance": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "ppH21_Salary": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "comp_Loan": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "netto": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SeveranceByTeamFileRequestDTO": {
+        "required": [
+          "bank",
+          "branchID",
+          "personID",
+          "ppayym",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "ppayym": {
+            "maxLength": 7,
+            "minLength": 1,
+            "type": "string"
+          },
+          "personID": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string",
+            "default": ""
+          },
+          "bank": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "documentFiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SeveranceByTeamDTO"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SeveranceRequestDTO": {
+        "required": [
+          "bank",
+          "branchID",
+          "personID",
+          "ppayym",
+          "serviceID"
+        ],
+        "type": "object",
+        "properties": {
+          "serviceID": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string",
+            "default": "PT"
+          },
+          "branchID": {
+            "type": "integer",
+            "format": "int32",
+            "default": 1
+          },
+          "ppayym": {
+            "maxLength": 7,
+            "minLength": 1,
+            "type": "string"
+          },
+          "personID": {
+            "maxLength": 50,
+            "minLength": 1,
+            "type": "string",
+            "default": ""
+          },
+          "bank": {
+            "maxLength": 5,
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "UserNotification": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "message": {
+            "type": "string",
+            "nullable": true
+          },
+          "data": {
+            "$ref": "#/components/schemas/UserTokenPermDTO"
+          },
+          "isSuccess": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "UserTokenPermDTO": {
+        "type": "object",
+        "properties": {
+          "accessToken": {
+            "type": "string",
+            "nullable": true
+          },
+          "refreshToken": {
+            "type": "string",
+            "nullable": true
+          },
+          "user": {
+            "$ref": "#/components/schemas/AuthenticateUserDTO"
+          },
+          "expiration": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "apiKey",
+        "description": "JWT Authorization header using the Bearer scheme. \r\n\r\n Enter 'Bearer' [space] and then your token in the text input below.\r\n\r\nExample: \"Bearer 12345abcdef\"",
+        "name": "Authorization",
+        "in": "header"
+      }
+    }
+  },
+  "security": [
+    {
+      "Bearer": [ ]
+    }
+  ]
+}

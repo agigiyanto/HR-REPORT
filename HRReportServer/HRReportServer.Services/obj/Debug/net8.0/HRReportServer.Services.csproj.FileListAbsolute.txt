@@ -1,0 +1,95 @@
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Services.deps.json
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Services.dll
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Services.pdb
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Business.dll
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Commons.dll
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Repositories.dll
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Repositories.pdb
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Business.pdb
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Commons.pdb
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.csproj.AssemblyReference.cache
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.AssemblyInfoInputs.cache
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.AssemblyInfo.cs
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.csproj.CoreCompileInputs.cache
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReport.485FCF50.Up2Date
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.dll
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\refint\HRReportServer.Services.dll
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.pdb
+D:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\ref\HRReportServer.Services.dll
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Services.deps.json
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Services.dll
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Services.pdb
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Business.dll
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Commons.dll
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Repositories.dll
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Repositories.pdb
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Business.pdb
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Commons.pdb
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.csproj.AssemblyReference.cache
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.GeneratedMSBuildEditorConfig.editorconfig
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.AssemblyInfoInputs.cache
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.AssemblyInfo.cs
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.csproj.CoreCompileInputs.cache
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReport.485FCF50.Up2Date
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.dll
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\refint\HRReportServer.Services.dll
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.pdb
+d:\Agi Giyanto\03. Project\HRIS\Backup\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\ref\HRReportServer.Services.dll
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-Black.ttf
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-BlackItalic.ttf
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-Bold.ttf
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-BoldItalic.ttf
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-ExtraBold.ttf
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-ExtraBoldItalic.ttf
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-ExtraLight.ttf
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-ExtraLightItalic.ttf
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-Italic.ttf
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-Light.ttf
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-LightItalic.ttf
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-Medium.ttf
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-MediumItalic.ttf
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-Regular.ttf
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-SemiBold.ttf
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-SemiBoldItalic.ttf
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-Thin.ttf
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-ThinItalic.ttf
+d:\Agi Giyanto\03. Project\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\OFL.txt
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-Black.ttf
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-BlackItalic.ttf
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-Bold.ttf
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-BoldItalic.ttf
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-ExtraBold.ttf
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-ExtraBoldItalic.ttf
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-ExtraLight.ttf
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-ExtraLightItalic.ttf
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-Italic.ttf
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-Light.ttf
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-LightItalic.ttf
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-Medium.ttf
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-MediumItalic.ttf
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-Regular.ttf
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-SemiBold.ttf
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-SemiBoldItalic.ttf
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-Thin.ttf
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\Lato-ThinItalic.ttf
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\LatoFont\OFL.txt
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Services.deps.json
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Services.dll
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Services.pdb
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Business.dll
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Commons.dll
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Repositories.dll
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Repositories.pdb
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Business.pdb
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\bin\Debug\net8.0\HRReportServer.Commons.pdb
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.csproj.AssemblyReference.cache
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.AssemblyInfoInputs.cache
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.AssemblyInfo.cs
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.csproj.CoreCompileInputs.cache
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReport.485FCF50.Up2Date
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.dll
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\refint\HRReportServer.Services.dll
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\HRReportServer.Services.pdb
+D:\Agi Giyanto\03. Project\01. Microservices\02. Backend\HRIS\HR-REPORT\HRReportServer\HRReportServer.Services\obj\Debug\net8.0\ref\HRReportServer.Services.dll
